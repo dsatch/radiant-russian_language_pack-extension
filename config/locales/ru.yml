@@ -10,8 +10,8 @@ ru:
          not_a_page: "должно быть страницей по адресу"
          not_permitted: 'должно быть допустимым значением'
          taken: 'имя ужe существует' # name_in_use
-         too_long: 'ограничение {{count}} символов' # character_limit
-         too_short: 'минимум {{count}} символов' # character_minimum
+         too_long: 'ограничение %{count} символов' # character_limit
+         too_short: 'минимум %{count} символов' # character_minimum
        models:
          page:
            attributes:
@@ -35,7 +35,7 @@ ru:
    body: 'Содержимое'
    breadcrumb: 'Хлебная крошка'
    buttons:
-     create: 'Создать' # removed {{name}} because of russian word cases problems
+     create: 'Создать' # removed %{name} because of russian word cases problems
      save_and_continue: 'Сохранить и продолжить'
      save_changes: 'Сохранить'
    cancel: 'Отменить'
@@ -64,7 +64,7 @@ ru:
        allow_password_reset?: "Позволять сбрасывать пароль"
    content: 'Содержимое'
    content_type: 'Content&#8209;Type'
-   creating_status: 'Создается {{model}}&#8230;'
+   creating_status: 'Создается %{model}&#8230;'
    date:
      abbr_day_names: [Вск, Пнд, Втр, Срд, "Чтв", Птн, Суб]
      abbr_month_names: [~, Янв, Фев, Мар, Апр, Май, Июн, Июл, Авг, Сен, Окт, Ноя, Дек]
@@ -80,7 +80,7 @@ ru:
        - :month
        - :day
    delete_layout: 'Удалить макет' #delete
-   delete_pages: 'Удалить {{pages}}'  #button
+   delete_pages: 'Удалить %{pages}'  #button
    delete_snippet: 'Удалить вставку'
    delete_user: 'Удалить пользователя'
    description: 'Описание'
@@ -157,13 +157,13 @@ ru:
    remove_field: 'Удалить поле'
    remove_layout: 'Удалить макет'
    remove_page: 'Удалить страницу'
-   remove_pages: 'Удалить {{pages}}'  #page title
+   remove_pages: 'Удалить %{pages}'  #page title
    remove_snippet: 'Удалить сниппет'
    remove_tab: 'Удалить вкладку'
    remove_user: 'Удалить пользователя'
    required: 'Обязательно'
    resource_controller:
-     not_found: "{{humanized_model_name}} не удалось найти."
+     not_found: "%{humanized_model_name} не удалось найти."
      removed: "Объекты успешно удалены."
      saved: "Данные сохранены."
      update_conflict: "Данные были модифицированы с момента загрузки. Измененмя не могут быть сохранены т.к. возможна потеря информации."
@@ -191,7 +191,7 @@ ru:
      layouts:
        remove_warning: 'Вы уверены что хотите <strong class="warning">безвозвратно удалить</strong> макет'
      pages:
-       remove_warning: 'Вы уверены что хотите <strong class="warning">безвозвратно удалить</strong> {{pages}}?'
+       remove_warning: 'Вы уверены что хотите <strong class="warning">безвозвратно удалить</strong> %{pages}?'
      snippets:
        remove_warning: 'Вы уверены что хотите <strong class="warning">безвозвратно удалить</strong> эту вставку?'
      users:

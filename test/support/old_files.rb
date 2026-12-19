@@ -1,6 +1,8 @@
-# The old translation files, as today's YAML reads them. A file that
-# loads is kept as it is. In one that doesn't (French, Japanese and
-# Italian), two changes are made:
+# The old translation files, as today's Rails reads them. Rails 2's
+# placeholders, such as {{pages}}, which Rails 3 and later show as they
+# are, are written as today's, %{pages} (as the Dutch pack already has
+# them). Otherwise a file that loads is kept as it is. In one that
+# doesn't (French, Japanese and Italian), two changes are made:
 # - a date order written as a list in brackets of symbols, such as
 #   [:day, :month, :year], which Ruby's YAML no longer reads, is written
 #   one item to a line, as Radiant's English writes it;
@@ -11,10 +13,11 @@
 require "yaml"
 
 module OldFiles
+  PLACEHOLDER = /\{\{(\w+)\}\}/
   ORDER = /^([ \t]*)order: \[[ \t]*(.*?)[ \t]*\][ \t]*$/
 
   def self.text(path)
-    text = File.read(path, encoding: "UTF-8")
+    text = File.read(path, encoding: "UTF-8").gsub(PLACEHOLDER) { "%{#{Regexp.last_match(1)}}" }
     return text if loads?(text)
 
     text = text.gsub(ORDER) do
