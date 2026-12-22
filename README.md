@@ -10,7 +10,7 @@ Add the gem to the site's Gemfile and run `bundle install`:
 gem "radiant-russian_language_pack-extension", github: "dsatch/radiant-russian_language_pack-extension", branch: "rails8"
 ```
 
-There's nothing else to do: Rails adds the pack's translations when the site starts. Words the pack doesn't translate are shown in English, as long as Radiant falls back to English (the fork's integration branch does; upstream Radiant doesn't yet).
+There's nothing else to do: Rails adds the pack's translations when the site starts. Words the pack doesn't translate are shown in English, as Radiant's `rails8` branch falls back to English.
 
 ## Keeping it up to date
 
